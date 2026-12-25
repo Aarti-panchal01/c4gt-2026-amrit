@@ -8,6 +8,11 @@
 [![Angular](https://img.shields.io/badge/Angular-4%20→%2020-dd0031)](https://angular.dev/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 
+![The rebuilt dashboard a helpline agent sees first, with call statistics, alerts and reports](docs/images/dashboard.png)
+
+*The new dashboard, on a test account.*
+
+
 ---
 
 ## 🗂️ Table of Contents
@@ -99,7 +104,7 @@ The codebase (≈118 components, 65 services, 138 templates) is migrated as a **
 | Week | Dates | Summary | Log |
 |------|-------|---------|-----|
 | 1 | Jun 10–16 | Codebase analysis, architecture docs, migration plan | [week-01](weekly-logs/week-01.md) |
-| 2–13 | Jun 17–Sep 10 | TBD (planning session Jun 15) | pending |
+| 2 onwards | From Jun 17 | See the weekly folder | [weekly-logs](weekly-logs/) |
 
 ---
 
@@ -145,6 +150,21 @@ npm start          # dev server at http://localhost:4200/#/login
 
 ---
 
+## 💡 What I learned
+
+- **Watch the running system.** The phone system's messages weren't written down anywhere. I added logging to the old app and worked out the format from real test traffic.
+- **Order matters.** A call can arrive before the agent has finished logging in, so the app has to wait before handling it.
+- **Odd-looking code often has a reason.** Several times I removed something that looked wrong, and it was making up for a quirk in the server.
+
+The longer story is in [my write-up](https://dev.to/aarti-panchal01/a-live-call-landed-rebuilding-indias-104-health-helpline-from-angular-4-to-angular-20-1jn7).
+
+## ⏭️ With more time
+
+- Unit tests for the state and route guards, not only end-to-end tests.
+- A full check with a keyboard and a screen reader.
+
+---
+
 ## 🤝 Mentorship
 
 This project is carried out under the Code for GovTech 2026 program, mentored by the AMRIT / Piramal Swasthya engineering team.
@@ -160,6 +180,3 @@ This project is carried out under the Code for GovTech 2026 program, mentored by
 This project follows the AMRIT platform license — GNU General Public License v3.0 (GPLv3).
 See the AMRIT repository (https://github.com/PSMRI/AMRIT) for details.
 
----
-
-Updating everyday
